@@ -1,0 +1,272 @@
+{
+  "produtos": [
+  {
+    "nome": "Matrix",
+    "genero": "Ficção Científica",
+    "diretor": "Wachowski",
+    "preco": "25",
+    "id": "1"
+  },
+  {
+    "nome": "Vingadores",
+    "genero": "Ação",
+    "diretor": "Russos",
+    "preco": "30",
+    "id": "2"
+  },
+  {
+    "nome": "Interestelar",
+    "genero": "Ficção Científica",
+    "diretor": "Christopher Nolan",
+    "preco": "35",
+    "id": "3"
+  },
+  {
+    "nome": "Pulp Fiction",
+    "genero": "Crime",
+    "diretor": "Quentin Tarantino",
+    "preco": "28",
+    "id": "4"
+  },
+  {
+    "nome": "O Poderoso Chefão",
+    "genero": "Drama",
+    "diretor": "Francis Ford Coppola",
+    "preco": "32",
+    "id": "5"
+  },
+  {
+    "nome": "A Viagem de Chihiro",
+    "genero": "Animação",
+    "diretor": "Hayao Miyazaki",
+    "preco": "29",
+    "id": "6"
+  },
+  {
+    "nome": "Clube da Luta",
+    "genero": "Drama",
+    "diretor": "David Fincher",
+    "preco": "27",
+    "id": "7"
+  },
+  {
+    "nome": "Mad Max: Estrada da Fúria",
+    "genero": "Ação",
+    "diretor": "George Miller",
+    "preco": "31",
+    "id": "8"
+  },
+  {
+    "nome": "Parasita",
+    "genero": "Suspense",
+    "diretor": "Bong Joon-ho",
+    "preco": "30",
+    "id": "9"
+  },
+  {
+    "nome": "Cidade de Deus",
+    "genero": "Drama",
+    "diretor": "Fernando Meirelles",
+    "preco": "26",
+    "id": "10"
+  },
+  {
+    "nome": "Blade Runner 2049",
+    "genero": "Ficção Científica",
+    "diretor": "Denis Villeneuve",
+    "preco": "34",
+    "id": "11"
+  },
+  {
+    "nome": "Toy Story",
+    "genero": "Animação",
+    "diretor": "John Lasseter",
+    "preco": "24",
+    "id": "12"
+  },
+  {
+    "nome": "O Senhor dos Anéis: A Sociedade do Anel",
+    "genero": "Fantasia",
+    "diretor": "Peter Jackson",
+    "preco": "38",
+    "id": "13"
+  },
+  {
+    "nome": "Corra!",
+    "genero": "Terror",
+    "diretor": "Jordan Peele",
+    "preco": "27",
+    "id": "14"
+  },
+  {
+    "nome": "Whiplash",
+    "genero": "Drama",
+    "genero_nota": "Música",
+    "diretor": "Damien Chazelle",
+    "preco": "28",
+    "id": "15"
+  },
+  {
+    "nome": "De Volta para o Futuro",
+    "genero": "Aventura",
+    "diretor": "Robert Zemeckis",
+    "preco": "26",
+    "id": "16"
+  },
+  {
+    "nome": "Jurassic Park",
+    "genero": "Aventura",
+    "diretor": "Steven Spielberg",
+    "preco": "29",
+    "id": "17"
+  },
+  {
+    "nome": "Batman: O Cavaleiro das Trevas",
+    "genero": "Ação",
+    "diretor": "Christopher Nolan",
+    "preco": "33",
+    "id": "18"
+  },
+  {
+    "nome": "Amélie Poulain",
+    "genero": "Romance",
+    "diretor": "Jean-Pierre Jeunet",
+    "preco": "25",
+    "id": "19"
+  },
+  {
+    "nome": "Akira",
+    "genero": "Animação",
+    "diretor": "Katsuhiro Otomo",
+    "preco": "30",
+    "id": "20"
+  },
+  {
+    "nome": "Duna: Parte Dois",
+    "genero": "Ficção Científica",
+    "diretor": "Denis Villeneuve",
+    "preco": "39",
+    "id": "21"
+  },
+  {
+    "nome": "Ilha do Medo",
+    "genero": "Suspense",
+    "diretor": "Martin Scorsese",
+    "preco": "28",
+    "id": "22"
+  },
+  {
+    "nome": "Gladiador",
+    "genero": "Ação",
+    "diretor": "Ridley Scott",
+    "preco": "29",
+    "id": "23"
+  },
+  {
+    "nome": "Wall-E",
+    "genero": "Animação",
+    "diretor": "Andrew Stanton",
+    "preco": "27",
+    "id": "24"
+  },
+  {
+    "nome": "O Iluminado",
+    "genero": "Terror",
+    "diretor": "Stanley Kubrick",
+    "preco": "28",
+    "id": "25"
+  },
+  {
+    "nome": "A Origem",
+    "genero": "Ficção Científica",
+    "diretor": "Christopher Nolan",
+    "preco": "34",
+    "id": "26"
+  },
+  {
+    "nome": "Bastardos Inglórios",
+    "genero": "Guerra",
+    "diretor": "Quentin Tarantino",
+    "preco": "31",
+    "id": "27"
+  },
+  {
+    "nome": "O Labirinto do Fauno",
+    "genero": "Fantasia",
+    "diretor": "Guillermo del Toro",
+    "preco": "29",
+    "id": "28"
+  },
+  {
+    "nome": "Superbad",
+    "genero": "Comédia",
+    "diretor": "Greg Mottola",
+    "preco": "22",
+    "id": "29"
+  },
+  {
+    "nome": "Seven: Os Sete Crimes Capitais",
+    "genero": "Suspense",
+    "diretor": "David Fincher",
+    "preco": "28",
+    "id": "30"
+  },
+  {
+    "nome": "Meu Amigo Totoro",
+    "genero": "Animação",
+    "diretor": "Hayao Miyazaki",
+    "preco": "26",
+    "id": "31"
+  },
+  {
+    "nome": "Tropa de Elite",
+    "genero": "Ação",
+    "diretor": "José Padilha",
+    "preco": "25",
+    "id": "32"
+  },
+  {
+    "nome": "La La Land",
+    "genero": "Romance",
+    "diretor": "Damien Chazelle",
+    "preco": "29",
+    "id": "33"
+  },
+  {
+    "nome": "Alien, o Oitavo Passageiro",
+    "genero": "Terror",
+    "diretor": "Ridley Scott",
+    "preco": "30",
+    "id": "34"
+  },
+  {
+    "nome": "Os Caça-Fantasmas",
+    "genero": "Comédia",
+    "diretor": "Ivan Reitman",
+    "preco": "24",
+    "id": "35"
+  },
+  {
+    "nome": "A Chegada",
+    "genero": "Ficção Científica",
+    "diretor": "Denis Villeneuve",
+    "preco": "32",
+    "id": "36"
+  },
+  {
+    "nome": "O Grande Hotel Budapeste",
+    "genero": "Comédia",
+    "diretor": "Wes Anderson",
+    "preco": "28",
+    "id": "37"
+  },
+  {
+    "nome": "Onde os Fracos Não Têm Vez",
+    "genero": "Suspense",
+    "diretor": "Coen",
+    "preco": "29",
+    "id": "38"
+  }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
